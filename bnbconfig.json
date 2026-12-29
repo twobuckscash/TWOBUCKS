@@ -1,0 +1,19 @@
+{
+  "project": "TWOBUCKS",
+  "website": "https://twobucks.cash",
+  "network": {
+    "name": "BNB Smart Chain",
+    "environment": "mainnet",
+    "chainId": 56,
+    "nativeCurrency": "BNB",
+    "blockExplorer": "https://bscscan.com"
+  },
+  "contract": {
+    "name": "TWOBUCKS",
+    "symbol": "TWOBUCKS",
+    "standard": "BEP-20",
+    "address": "0x3319bcCF113360230800A92DCc3f02e06e679520",
+    "source": "./TWOBUCKS.sol",
+    "abi": "./TWOBUCKS.abi.json"
+  }
+}
